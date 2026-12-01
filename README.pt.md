@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-qual-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-bid-qual-check-hero-en-light.webp" width="100%" alt="Imagem do dsh-bid-qual-check: uma linha de um registo de condições de qualificação — a célula do requisito está vazia enquanto a situação do concorrente, a prova documental e o veredicto estão registados; as quatro colunas formam um ciclo fechado cuja abertura leva BQ-001; o cabeçalho BQ-006, o número de ordem BQ-007 e as três partes de uma partida eliminatória BQ-005 estão verificados; BQ-004 é ignorada por o vocabulário de veredictos não estar configurado; o rodapé indica issues 1 e skipped 1 e deixa o veredicto ao revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-light.webp" width="100%" alt="Imagem do dsh-bid-qual-check: uma linha de um registo de condições de qualificação — a célula do requisito está vazia enquanto a situação do concorrente, a prova documental e o veredicto estão registados; as quatro colunas formam um ciclo fechado cuja abertura leva BQ-001; o cabeçalho BQ-006, o número de ordem BQ-007 e as três partes de uma partida eliminatória BQ-005 estão verificados; BQ-004 é ignorada por o vocabulário de veredictos não estar configurado; o rodapé indica issues 1 e skipped 1 e deixa o veredicto ao revisor">
 </picture>
 
 # dsh-bid-qual-check
@@ -45,11 +45,11 @@ Não decide conformidade, qualificação ou validade dos originais; apenas lista
 O repositório inclui uma amostra de um minuto: após construir, execute `node samples/quickstart/run.mjs`. A entrada está em `samples/quickstart/input/` e o resultado esperado em `samples/quickstart/expected/result.json`.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-qual-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-bid-qual-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-bid-qual-check: o material (registo JSON/YAML) e o pacote de regras (8 regras validadas na carga) confluem no motor, cujas regras se distribuem em três camadas — cabeçalho BQ-006, linha BQ-005/BQ-007, célula BQ-001/BQ-002/BQ-003/BQ-004/BQ-008; o resultado sai por dois canais, issues[] e skipped[] (BQ-004 é ignorada por values não estar configurado); o relatório segue para revisão humana, sem veredicto de qualificação, sem conferir originais e sem decidir a exclusão">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-bid-qual-check: o material (registo JSON/YAML) e o pacote de regras (8 regras validadas na carga) confluem no motor, cujas regras se distribuem em três camadas — cabeçalho BQ-006, linha BQ-005/BQ-007, célula BQ-001/BQ-002/BQ-003/BQ-004/BQ-008; o resultado sai por dois canais, issues[] e skipped[] (BQ-004 é ignorada por values não estar configurado); o relatório segue para revisão humana, sem veredicto de qualificação, sem conferir originais e sem decidir a exclusão">
 </picture>
 
-![dsh-bid-qual-check: execução real de terminal](docs/assets/dsh-bid-qual-check-demo.gif)
+![dsh-bid-qual-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

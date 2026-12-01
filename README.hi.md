@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-qual-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-bid-qual-check-hero-en-light.webp" width="100%" alt="dsh-bid-qual-check चित्र: अर्हता शर्तों के रजिस्टर की एक पंक्ति — आवश्यकता का खाना खाली है जबकि प्रतिभागी की स्थिति, प्रमाण और निर्णय दर्ज हैं; चारों कॉलम एक बंद चक्र बनाते हैं जिसका अंतर BQ-001 दिखाता है; हेडर BQ-006, क्रमांक BQ-007 और निर्णायक मद के तीनों भाग BQ-005 जाँचे गए हैं; BQ-004 छोड़ा गया है क्योंकि निर्णय-शब्दावली कॉन्फ़िगर नहीं है; नीचे issues 1 और skipped 1 हैं, निर्णय समीक्षक पर छोड़ा गया है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-light.webp" width="100%" alt="dsh-bid-qual-check चित्र: अर्हता शर्तों के रजिस्टर की एक पंक्ति — आवश्यकता का खाना खाली है जबकि प्रतिभागी की स्थिति, प्रमाण और निर्णय दर्ज हैं; चारों कॉलम एक बंद चक्र बनाते हैं जिसका अंतर BQ-001 दिखाता है; हेडर BQ-006, क्रमांक BQ-007 और निर्णायक मद के तीनों भाग BQ-005 जाँचे गए हैं; BQ-004 छोड़ा गया है क्योंकि निर्णय-शब्दावली कॉन्फ़िगर नहीं है; नीचे issues 1 और skipped 1 हैं, निर्णय समीक्षक पर छोड़ा गया है">
 </picture>
 
 # dsh-bid-qual-check
@@ -45,11 +45,11 @@ dsh plugin --profile <name> add dsh-bid-qual-check
 रिपॉज़िटरी में एक मिनट की नमूना शामिल है: बिल्ड के बाद `node samples/quickstart/run.mjs` चलाएँ। इनपुट `samples/quickstart/input/` में और अपेक्षित परिणाम `samples/quickstart/expected/result.json` में है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-qual-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-bid-qual-check-flow-v5-light.svg" width="100%" alt="dsh-bid-qual-check संरचना: सामग्री (JSON/YAML रजिस्टर) और नियम-पैक (लोड पर सत्यापित 8 नियम) जाँच इंजन में मिलते हैं; नियम तीन परतों में हैं — हेडर BQ-006, पंक्ति BQ-005/BQ-007, सेल BQ-001/BQ-002/BQ-003/BQ-004/BQ-008; परिणाम दो चैनलों से निकलता है, issues[] और skipped[] (BQ-004 छोड़ा गया क्योंकि values कॉन्फ़िगर नहीं है); रिपोर्ट मानव समीक्षा के पास जाती है — अर्हता का निर्णय नहीं, मूल दस्तावेज़ों की जाँच नहीं, बहिष्कार का निर्णय नहीं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-flow-v5-light.svg" width="100%" alt="dsh-bid-qual-check संरचना: सामग्री (JSON/YAML रजिस्टर) और नियम-पैक (लोड पर सत्यापित 8 नियम) जाँच इंजन में मिलते हैं; नियम तीन परतों में हैं — हेडर BQ-006, पंक्ति BQ-005/BQ-007, सेल BQ-001/BQ-002/BQ-003/BQ-004/BQ-008; परिणाम दो चैनलों से निकलता है, issues[] और skipped[] (BQ-004 छोड़ा गया क्योंकि values कॉन्फ़िगर नहीं है); रिपोर्ट मानव समीक्षा के पास जाती है — अर्हता का निर्णय नहीं, मूल दस्तावेज़ों की जाँच नहीं, बहिष्कार का निर्णय नहीं">
 </picture>
 
-![dsh-bid-qual-check का असली टर्मिनल रन](docs/assets/dsh-bid-qual-check-demo.gif)
+![dsh-bid-qual-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-qual-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-bid-qual-check-hero-en-light.webp" width="100%" alt="dsh-bid-qual-check hero: one row of a bidder qualification checklist — the requirement cell is blank while the bidder's position, evidence and verdict are recorded; the four columns form a closed loop whose gap carries BQ-001; header BQ-006, sequence BQ-007 and the three-part pass/fail record BQ-005 are checked; BQ-004 is skipped because the verdict vocabulary is not configured; the footer reports issues 1 and skipped 1 and leaves the verdict to the reviewer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-light.webp" width="100%" alt="dsh-bid-qual-check hero: one row of a bidder qualification checklist — the requirement cell is blank while the bidder's position, evidence and verdict are recorded; the four columns form a closed loop whose gap carries BQ-001; header BQ-006, sequence BQ-007 and the three-part pass/fail record BQ-005 are checked; BQ-004 is skipped because the verdict vocabulary is not configured; the footer reports issues 1 and skipped 1 and leaves the verdict to the reviewer">
 </picture>
 
 # dsh-bid-qual-check
@@ -47,11 +47,11 @@ It does not decide compliance, qualification or the validity of evidence origina
 A one-minute sample ships with the repository: build, then run `node samples/quickstart/run.mjs`. The input is in `samples/quickstart/input/` and the expected result in `samples/quickstart/expected/result.json`.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-qual-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-bid-qual-check-flow-v5-light.svg" width="100%" alt="dsh-bid-qual-check structure: the material (JSON/YAML checklist) and the rule pack (8 rules validated on load) merge into the check engine, whose rules sit in three lanes — header BQ-006, row BQ-005/BQ-007, cell BQ-001/BQ-002/BQ-003/BQ-004/BQ-008; results leave as two channels, issues[] and skipped[] (BQ-004 skipped because values are not configured); the report goes to human review, with no eligibility finding, no originals checked and no rejection verdict">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-flow-v5-light.svg" width="100%" alt="dsh-bid-qual-check structure: the material (JSON/YAML checklist) and the rule pack (8 rules validated on load) merge into the check engine, whose rules sit in three lanes — header BQ-006, row BQ-005/BQ-007, cell BQ-001/BQ-002/BQ-003/BQ-004/BQ-008; results leave as two channels, issues[] and skipped[] (BQ-004 skipped because values are not configured); the report goes to human review, with no eligibility finding, no originals checked and no rejection verdict">
 </picture>
 
-![dsh-bid-qual-check: real terminal run](docs/assets/dsh-bid-qual-check-demo.gif)
+![dsh-bid-qual-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 
