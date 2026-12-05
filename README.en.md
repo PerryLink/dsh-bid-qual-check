@@ -7,13 +7,13 @@
 
 # dsh-bid-qual-check
 
-Current version `0.2.15`.
+Current version `0.2.16`.
 
 **Walk a bidder qualification condition register row by row and point at exactly which row and column do not close the loop.**
 
 For bid specialists, tender agents and qualification reviewers: hand it a JSON/YAML register and get back a difference list you can review line by line — the original is never modified, no compliance verdict is issued.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
