@@ -7,7 +7,7 @@
 
 # dsh-bid-qual-check
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **把投标人资格条件核对表逐行过一遍，指出哪一行、哪一栏没有闭环。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-bid-qual-check
 
 ## 它是什么
 
-![dsh-bid-qual-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-demo.gif)
+![dsh-bid-qual-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-bid-qual-check` 读取一份**投标人资格条件核对表**——表头加每条资格条件一行——核对这张表自身的逐条闭环：每条资格条件是否填写了要求内容、是否记录了投标人实际情况、是否附了证明材料、核对结论是否使用本机构口径的取值、否决项是否同时记录三者、表头是否写明项目与投标人、序号是否唯一、要求内容是否残留模板占位符。输出是一份「哪一行、哪一栏、差什么、怎么补」的差异清单。
 

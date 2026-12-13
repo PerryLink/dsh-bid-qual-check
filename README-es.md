@@ -49,9 +49,9 @@ El repositorio incluye una muestra de un minuto: tras construir, ejecute `node s
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-bid-qual-check: el material (registro JSON/YAML) y el paquete de reglas (8 reglas validadas al cargar) confluyen en el motor, cuyas reglas se reparten en tres capas — cabecera BQ-006, fila BQ-005/BQ-007, celda BQ-001/BQ-002/BQ-003/BQ-004/BQ-008; el resultado sale por dos canales, issues[] y skipped[] (BQ-004 se omite porque values no está configurado); el informe pasa a revisión humana, sin dictamen de cualificación, sin cotejar originales y sin decidir la exclusión">
 </picture>
 
-![dsh-bid-qual-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-demo.gif)
+![dsh-bid-qual-check: mockup ilustrativo (salida real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-demo.gif)
 
-*Repetición animada de una ejecución real registrada en este repositorio.*
+*Mockup ilustrativo: fotogramas animados renderizados a partir de la salida real del comando en este repositorio (no es una captura de pantalla).*
 
 ## Instalación en tres pasos
 

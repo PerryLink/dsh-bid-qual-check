@@ -49,9 +49,9 @@ dsh plugin --profile <name> add dsh-bid-qual-check
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-flow-v5-light.svg" width="100%" alt="dsh-bid-qual-check संरचना: सामग्री (JSON/YAML रजिस्टर) और नियम-पैक (लोड पर सत्यापित 8 नियम) जाँच इंजन में मिलते हैं; नियम तीन परतों में हैं — हेडर BQ-006, पंक्ति BQ-005/BQ-007, सेल BQ-001/BQ-002/BQ-003/BQ-004/BQ-008; परिणाम दो चैनलों से निकलता है, issues[] और skipped[] (BQ-004 छोड़ा गया क्योंकि values कॉन्फ़िगर नहीं है); रिपोर्ट मानव समीक्षा के पास जाती है — अर्हता का निर्णय नहीं, मूल दस्तावेज़ों की जाँच नहीं, बहिष्कार का निर्णय नहीं">
 </picture>
 
-![dsh-bid-qual-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-demo.gif)
+![dsh-bid-qual-check का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 
