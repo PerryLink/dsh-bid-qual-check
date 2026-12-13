@@ -7,6 +7,8 @@
 
 # dsh-bid-qual-check
 
+Versión actual `0.2.20`。
+
 **Recorra un registro de condiciones de cualificación del licitante fila por fila y señale exactamente qué fila y qué columna no cierran el circuito.**
 
 Para especialistas en licitaciones, agentes de contratación y revisores de cualificación: reciba un registro JSON/YAML y obtenga una lista de diferencias revisable línea por línea; el original no se modifica y no se emite un veredicto de cumplimiento.
@@ -60,7 +62,7 @@ El repositorio incluye una muestra de un minuto: tras construir, ejecute `node s
    ```sh
    # canal git (último main; equivale a git+https://github.com/PerryLink/dsh-bid-qual-check.git)
    dsh plugin --profile <name> add github:PerryLink/dsh-bid-qual-check
-   # canal npm (versión publicada 0.2.14)
+   # canal npm (versión publicada 0.2.15)
    dsh plugin --profile <name> add dsh-bid-qual-check
    # canal tarball: tras pnpm pack en este repositorio
    dsh plugin --profile <name> add ./dsh-bid-qual-check-<version>.tgz
@@ -316,7 +318,7 @@ Todo lo anterior puede comprobarse directamente en `src/index.ts` y `cordis.patc
 ## Solución de problemas
 
 - **El plugin se instala pero la herramienta no aparece.** Compruebe que `main` resuelve a `lib/index.mjs` y que `pnpm run build` lo generó; un `main` erróneo hace que el cargador omita la entrada en silencio.
-- **`dsh plugin add` rechaza el paquete como incompatible.** El rango de peers cubre `0.1.x` y `0.2.x`; si su runtime queda fuera, conceda una exención explícita: `dsh plugin --profile <name> allow-version dsh-bid-qual-check@0.2.14 --dsh-version <runtime> --accept-risk`.
+- **`dsh plugin add` rechaza el paquete como incompatible.** El rango de peers cubre `0.1.x` y `0.2.x`; si su runtime queda fuera, conceda una exención explícita: `dsh plugin --profile <name> allow-version dsh-bid-qual-check@0.2.15 --dsh-version <runtime> --accept-risk`.
 - **Una regla no se ejecutó.** Lea el arreglo `skipped`; nombra el id y el motivo.
 - **`check` informa `manifest-peers` como fallo.** El verificador estático compara con un rango de peers fijo anterior a la línea 0.2. El runtime aplica la compatibilidad al instalar, así que el rango declarado es el correcto; es un problema conocido de `dsh-plugin-dev`.
 - **`BQ-002` salta en una condición que considero evidente.** Una celda de situación real vacía significa «no comprobado», el único estado que un registro de cualificación no debe tener. Registre la situación, aunque sea obvia.

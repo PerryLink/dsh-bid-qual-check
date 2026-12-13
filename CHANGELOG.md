@@ -4,6 +4,10 @@
 
 ## [0.2.20] - 2026-12-13
 
+### Fixed
+
+- Docs: expand `scripts/check-readme-sync.mjs` to all five READMEs, add the missing "current version" lines to the Spanish, Portuguese and Hindi READMEs (`0.2.20`), and correct the published npm version in the install block to 0.2.15.
+
 ### Changed
 
 - Image assets are now labelled as **Illustrative mockup** (frames rendered from real command output, not screenshots): README captions/alt text were corrected, and `capture.json`/`screenshots.json` record the illustrative flag. No code/API change.

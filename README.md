@@ -62,7 +62,7 @@ dsh plugin --profile <name> add dsh-bid-qual-check
    ```sh
    # git 通道（最新 main；等价于 git+https://github.com/PerryLink/dsh-bid-qual-check.git）
    dsh plugin --profile <name> add github:PerryLink/dsh-bid-qual-check
-   # npm 通道（已发布版本 0.2.14）
+   # npm 通道（已发布版本 0.2.15）
    dsh plugin --profile <name> add dsh-bid-qual-check
    # tarball 通道：本仓库 pnpm pack 后
    dsh plugin --profile <name> add ./dsh-bid-qual-check-<version>.tgz
@@ -301,7 +301,7 @@ rows:
 ## 疑难排查
 
 - **插件装上了但工具不出现。** 确认 `main` 指向 `lib/index.mjs` 且 `pnpm run build` 已生成该文件；`main` 写错会让加载器静默跳过该条目。
-- **`dsh plugin add` 报版本不兼容。** peer 范围覆盖 `0.1.x` 与 `0.2.x`；若运行时在其之外，可显式豁免：`dsh plugin --profile <name> allow-version dsh-bid-qual-check@0.2.14 --dsh-version <runtime> --accept-risk`。
+- **`dsh plugin add` 报版本不兼容。** peer 范围覆盖 `0.1.x` 与 `0.2.x`；若运行时在其之外，可显式豁免：`dsh plugin --profile <name> allow-version dsh-bid-qual-check@0.2.15 --dsh-version <runtime> --accept-risk`。
 - **某条规则没有执行。** 查看 `skipped` 数组，其中写明了规则 id 与原因。
 - **`check` 报 `manifest-peers` 失败。** 静态检查器比对的是一份早于 0.2 世代的硬编码 peer 范围；安装期的 peer 校验以运行时为准。这是 `dsh-plugin-dev` 的已知上游问题。
 - **`BQ-002` 对看似显然的条件也报。** 空白「投标人情况」意味着「没核对」——这正是核对表最不该出现的状态；即使条件显而易见，也请把那句话写进栏里。
