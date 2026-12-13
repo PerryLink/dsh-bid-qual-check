@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-light.webp" width="100%" alt="Imagem do dsh-bid-qual-check: uma linha de um registo de condições de qualificação — a célula do requisito está vazia enquanto a situação do concorrente, a prova documental e o veredicto estão registados; as quatro colunas formam um ciclo fechado cuja abertura leva BQ-001; o cabeçalho BQ-006, o número de ordem BQ-007 e as três partes de uma partida eliminatória BQ-005 estão verificados; BQ-004 é ignorada por o vocabulário de veredictos não estar configurado; o rodapé indica issues 1 e skipped 1 e deixa o veredicto ao revisor">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-tool-card-2026-12-13.png" width="100%" alt="dsh-bid-qual-check cartão real de resultado de ferramenta: a chamada bid_qual_check expandida na interface web do DeepSeek Harness, com os argumentos de entrada e a saída real">
 </picture>
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): a interface web do DeepSeek Harness exibindo o resultado real da ferramenta <code>bid_qual_check</code>; a sessão é um fixture criado a partir da saída genuína deste plugin e carregado pelo host, não uma maquete.</sub>
 
 # dsh-bid-qual-check
 
-Versão atual `0.2.20`。
+Versão atual `0.2.21`。
 
 **Percorra um registo de condições de qualificação do concorrente linha a linha e aponte exatamente qual linha e qual coluna não fecham o circuito.**
 
@@ -344,7 +345,7 @@ pnpm run check:readmes
 node ../scripts/sync-shared.mjs dsh-bid-qual-check   # atualiza src/shared a partir de ../_shared
 ```
 
-O plugin é **orientado a dados**: `src/model.ts` declara a forma da tabela, o kit compartilhado fornece o leitor e o motor de verificação, e o pacote de regras declara cada verificação. As imagens do README são geradas por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python 3 + Pillow para o hero WebP; o diagrama SVG é escrito diretamente) e podem ser executadas novamente.
+O plugin é **orientado a dados**: `src/model.ts` declara a forma da tabela, o kit compartilhado fornece o leitor e o motor de verificação, e o pacote de regras declara cada verificação. As imagens do README são geradas por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python 3 + Pillow para o hero WebP; o diagrama SVG é escrito diretamente) e podem ser executadas novamente. O hero do README agora é uma captura real do cartão de resultado da ferramenta, `docs/assets/dsh-bid-qual-check-tool-card-2026-12-13.png`, obtida com Playwright a partir da interface web do DSH dsh-v0.3.0-rc.1 renderizando uma sessão fixture criada com a saída real da ferramenta (2026-12-13); as antigas capas, os diagramas de fluxo e as demos gerados por programa continuam em `docs/assets/` para links externos.
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `deepseek`, `cordis`, `bid`, `qual`
 

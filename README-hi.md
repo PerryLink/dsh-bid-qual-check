@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-light.webp" width="100%" alt="dsh-bid-qual-check चित्र: अर्हता शर्तों के रजिस्टर की एक पंक्ति — आवश्यकता का खाना खाली है जबकि प्रतिभागी की स्थिति, प्रमाण और निर्णय दर्ज हैं; चारों कॉलम एक बंद चक्र बनाते हैं जिसका अंतर BQ-001 दिखाता है; हेडर BQ-006, क्रमांक BQ-007 और निर्णायक मद के तीनों भाग BQ-005 जाँचे गए हैं; BQ-004 छोड़ा गया है क्योंकि निर्णय-शब्दावली कॉन्फ़िगर नहीं है; नीचे issues 1 और skipped 1 हैं, निर्णय समीक्षक पर छोड़ा गया है">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-tool-card-2026-12-13.png" width="100%" alt="dsh-bid-qual-check वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में bid_qual_check कॉल का विस्तारित रूप, इनपुट आर्ग्युमेंट और वास्तविक आउटपुट">
 </picture>
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): DeepSeek Harness Web UI में <code>bid_qual_check</code> टूल-परिणाम का वास्तविक रेंडर — सत्र इस प्लगइन के असली टूल-आउटपुट से बने fixture से बनाया गया है और होस्ट द्वारा पढ़ा गया है, यह मॉकअप नहीं है।</sub>
 
 # dsh-bid-qual-check
 
-वर्तमान संस्करण `0.2.20`।
+वर्तमान संस्करण `0.2.21`।
 
 **निविदा प्रतिभागी की अर्हता शर्तों के रजिस्टर को पंक्ति-दर-पंक्ति जाँचें और ठीक उसी पंक्ति व कॉलम की ओर इशारा करें जहाँ चक्र पूरा नहीं होता।**
 
@@ -344,7 +345,7 @@ pnpm run check:readmes
 node ../scripts/sync-shared.mjs dsh-bid-qual-check   # ../_shared से src/shared ताज़ा करें
 ```
 
-प्लगइन **डेटा-चालित** है: `src/model.ts` तालिका का आकार घोषित करता है, साझा किट पाठक और जाँच इंजन देता है, और नियम-पैक हर जाँच घोषित करता है। README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप से बनती हैं (hero WebP के लिए Python 3 + Pillow; SVG आरेख सीधे लिखा जाता है) और दोबारा चलाई जा सकती हैं।
+प्लगइन **डेटा-चालित** है: `src/model.ts` तालिका का आकार घोषित करता है, साझा किट पाठक और जाँच इंजन देता है, और नियम-पैक हर जाँच घोषित करता है। README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप से बनती हैं (hero WebP के लिए Python 3 + Pillow; SVG आरेख सीधे लिखा जाता है) और दोबारा चलाई जा सकती हैं। README का hero अब वास्तविक टूल-परिणाम कार्ड स्क्रीनशॉट है — `docs/assets/dsh-bid-qual-check-tool-card-2026-12-13.png`, जिसे DSH dsh-v0.3.0-rc.1 Web UI द्वारा टूल के असली आउटपुट से बने fixture सत्र को रेंडर करते हुए Playwright से लिया गया (2026-12-13); प्रोग्रामेटिक रूप से बनाए पुराने hero बैनर, फ़्लो आरेख और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `deepseek`, `cordis`, `bid`, `qual`
 

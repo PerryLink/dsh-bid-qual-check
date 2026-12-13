@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-zh-light.webp" width="100%" alt="dsh-bid-qual-check 配图：投标人资格条件核对表的一行——要求内容为空，投标人情况、证明材料、核对结论已留痕，四栏以箭头连成闭环，缺口处标出 BQ-001；表头 BQ-006、序号 BQ-007、否决项三栏同填 BQ-005 均已核对；BQ-004 因结论口径未配置进入 skipped；底部为 issues 1 · skipped 1，结论留给审核人">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-tool-card-2026-12-13.png" width="100%" alt="dsh-bid-qual-check 真实工具结果卡片：DeepSeek Harness Web UI 中 bid_qual_check 工具调用展开后的输入参数与真实输出">
 </picture>
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：DeepSeek Harness Web UI 对 <code>bid_qual_check</code> 工具结果的真实渲染——会话由本插件的真实工具输出构造为 fixture，再由宿主读取与渲染，不是示意图。</sub>
 
 # dsh-bid-qual-check
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 **把投标人资格条件核对表逐行过一遍，指出哪一行、哪一栏没有闭环。**
 
@@ -327,7 +328,7 @@ pnpm run check:readmes
 node ../scripts/sync-shared.mjs dsh-bid-qual-check   # 从 ../_shared 刷新 src/shared
 ```
 
-插件是**数据驱动**的：`src/model.ts` 声明表格形状，共享套件提供读取与检查引擎，规则包声明每条检查。配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python 3 + Pillow 渲染 hero WebP，SVG 结构图直接手写），可重复执行。
+插件是**数据驱动**的：`src/model.ts` 声明表格形状，共享套件提供读取与检查引擎，规则包声明每条检查。配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python 3 + Pillow 渲染 hero WebP，SVG 结构图直接手写），可重复执行。hero 已换成真实工具结果卡片截图 `docs/assets/dsh-bid-qual-check-tool-card-2026-12-13.png`（DSH dsh-v0.3.0-rc.1 Web UI 对真实工具输出的渲染）；程序化生成的旧 hero 横幅、流程图与演示图仍保留在 `docs/assets/` 供外链。
 
 Topics：`dsh`, `dsh-plugin`, `deepseek-harness`, `deepseek`, `cordis`, `bid`, `qual`
 

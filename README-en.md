@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-hero-en-light.webp" width="100%" alt="dsh-bid-qual-check hero: one row of a bidder qualification checklist — the requirement cell is blank while the bidder's position, evidence and verdict are recorded; the four columns form a closed loop whose gap carries BQ-001; header BQ-006, sequence BQ-007 and the three-part pass/fail record BQ-005 are checked; BQ-004 is skipped because the verdict vocabulary is not configured; the footer reports issues 1 and skipped 1 and leaves the verdict to the reviewer">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-qual-check/main/docs/assets/dsh-bid-qual-check-tool-card-2026-12-13.png" width="100%" alt="dsh-bid-qual-check real tool-result card: the bid_qual_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and real output">
 </picture>
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the DeepSeek Harness Web UI rendering of the <code>bid_qual_check</code> tool result — the session is a fixture built from this plugin's genuine tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-bid-qual-check
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Walk a bidder qualification condition register row by row and point at exactly which row and column do not close the loop.**
 
@@ -344,7 +345,7 @@ pnpm run check:readmes
 node ../scripts/sync-shared.mjs dsh-bid-qual-check   # refresh src/shared from ../_shared
 ```
 
-The plugin is **data-driven**: `src/model.ts` declares the table shape, the shared kit supplies the reader and the check engine, and the rule pack declares every check. README images are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python 3 + Pillow for the hero WebP; the SVG diagram is written directly) and are safe to re-run.
+The plugin is **data-driven**: `src/model.ts` declares the table shape, the shared kit supplies the reader and the check engine, and the rule pack declares every check. README images are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python 3 + Pillow for the hero WebP; the SVG diagram is written directly) and are safe to re-run. The README hero is now a real tool-result-card screenshot, `docs/assets/dsh-bid-qual-check-tool-card-2026-12-13.png`, captured with Playwright from the DSH dsh-v0.3.0-rc.1 Web UI rendering a fixture session built from the tool's real output (2026-12-13); the programmatically generated older hero banners, flow diagrams and demo images stay in `docs/assets/` for external links.
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `deepseek`, `cordis`, `bid`, `qual`
 
