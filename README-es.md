@@ -8,7 +8,7 @@
 
 # dsh-bid-qual-check
 
-Versión actual `0.2.23`。
+Versión actual `0.2.24`。
 
 **Recorra un registro de condiciones de cualificación del licitante fila por fila y señale exactamente qué fila y qué columna no cierran el circuito.**
 
