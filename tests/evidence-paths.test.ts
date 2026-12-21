@@ -1,10 +1,11 @@
 import { readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 
 describe('rule-pack evidence paths', () => {
   it('every referenced evidence file exists', () => {
-    const root = new URL('..', import.meta.url).pathname
+    const root = fileURLToPath(new URL('..', import.meta.url))
     const yaml = readFileSync(join(root, 'rules/bid-qual-check.yaml'), 'utf8')
     const refs = [...yaml.matchAll(/rules\/evidence\/([A-Za-z0-9._-]+\.md)/g)].map(m => m[1] as string)
     expect(refs.length).toBeGreaterThan(0)

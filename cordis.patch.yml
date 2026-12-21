@@ -4,5 +4,5 @@
 # composed config. A row's `id` must be unique within the layer stack; `name`
 # resolves the plugin module through the installed package (package.json#main).
 - insert:
-    - id: dsh-bid-qual-check
+    - id: perrylink-bid-qual-check
       name: dsh-bid-qual-check
