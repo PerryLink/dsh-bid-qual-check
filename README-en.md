@@ -8,7 +8,7 @@
 
 # dsh-bid-qual-check
 
-Current version `0.2.24`.
+Current version `0.2.25`.
 
 **Walk a bidder qualification condition register row by row and point at exactly which row and column do not close the loop.**
 

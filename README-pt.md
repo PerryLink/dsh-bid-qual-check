@@ -8,7 +8,7 @@
 
 # dsh-bid-qual-check
 
-Versão atual `0.2.24`。
+Versão atual `0.2.25`。
 
 **Percorra um registo de condições de qualificação do concorrente linha a linha e aponte exatamente qual linha e qual coluna não fecham o circuito.**
 
