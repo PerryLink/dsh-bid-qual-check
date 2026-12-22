@@ -1,7 +1,7 @@
 {
   "name": "dsh-bid-qual-check",
   "version": "0.2.25",
-  "description": "投标人资格条件核对（按资格条件与证明材料核对逐条响应，仅提示差异，不作出定性结论）",
+  "description": "投标人资格条件核对表检查插件：按资格条件、投标人情况与证明材料逐条核对闭环并标注差异。",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "samples",
     "TROUBLESHOOTING.md",
