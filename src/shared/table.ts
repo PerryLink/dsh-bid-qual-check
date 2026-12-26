@@ -82,19 +82,88 @@ function pick(fields: Record<string, string>, aliases: readonly string[]): strin
   return undefined
 }
 
+function parseDelimitedRows(source: string, delimiter: ',' | '\t'): Record<string, string>[] {
+  const text = source.replace(/^\uFEFF/, '')
+  const rows: string[][] = []
+  let row: string[] = []
+  let cell = ''
+  let inQuotes = false
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i]!
+    if (inQuotes) {
+      if (ch === '"') {
+        if (text[i + 1] === '"') {
+          cell += '"'
+          i++
+        } else {
+          inQuotes = false
+        }
+      } else {
+        cell += ch
+      }
+      continue
+    }
+    if (ch === '"') {
+      inQuotes = true
+    } else if (ch === delimiter) {
+      row.push(cell)
+      cell = ''
+    } else if (ch === '\r') {
+      if (text[i + 1] === '\n') i++
+      row.push(cell)
+      if (row.some((c) => c.trim() !== '')) rows.push(row)
+      row = []
+      cell = ''
+    } else if (ch === '\n') {
+      row.push(cell)
+      if (row.some((c) => c.trim() !== '')) rows.push(row)
+      row = []
+      cell = ''
+    } else {
+      cell += ch
+    }
+  }
+  row.push(cell)
+  if (row.some((c) => c.trim() !== '')) rows.push(row)
+  if (rows.length < 2) throw new MaterialError('CSV/TSV 至少需要表头与一行数据')
+  const headers = rows[0]!.map((h) => h.trim())
+  return rows.slice(1).map((cells) => {
+    const record: Record<string, string> = {}
+    headers.forEach((h, idx) => {
+      if (h !== '') record[h] = (cells[idx] ?? '').trim()
+    })
+    return record
+  })
+}
+
+function detectDelimiter(source: string, target: string): ',' | '\t' | undefined {
+  const lower = target.toLowerCase()
+  if (lower.endsWith('.tsv')) return '\t'
+  if (lower.endsWith('.csv')) return ','
+  const firstLine = source.replace(/^\uFEFF/, '').split(/\r?\n/, 1)[0] ?? ''
+  if (firstLine.startsWith('{') || firstLine.startsWith('[') || firstLine.startsWith('- ')) return undefined
+  if (/^\s*[^,\t:]+:\s/.test(firstLine) || /^\s*[^,\t:]+:\s*$/.test(firstLine)) return undefined
+  if (firstLine.includes('\t')) return '\t'
+  if (firstLine.includes(',')) return ','
+  return undefined
+}
+
 /**
  * Parse one material into a table.
  *
- * @param source - JSON or YAML text.
+ * @param source - JSON, YAML, CSV, or TSV text.
  * @param target - description of where the material came from.
  * @param spec - the plugin's table shape.
  * @returns the normalized table.
  */
 export function parseTable(source: string, target: string, spec: TableSpec): TableInput {
-  const trimmed = source.trim()
+  const trimmed = source.replace(/^\uFEFF/, '').trim()
   if (trimmed === '') throw new MaterialError('材料为空')
   let document: unknown
-  if (trimmed.startsWith('{') || trimmed.startsWith('[')) {
+  const delimiter = detectDelimiter(trimmed, target)
+  if (delimiter !== undefined) {
+    document = parseDelimitedRows(trimmed, delimiter)
+  } else if (trimmed.startsWith('{') || trimmed.startsWith('[')) {
     try {
       document = JSON.parse(trimmed)
     } catch (error) {
