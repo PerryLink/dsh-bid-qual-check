@@ -8,6 +8,11 @@
 
 ![dsh-bid-qual-check 工具卡片](docs/assets/dsh-bid-qual-check-tool-card-2026-12-13.png)
 
+
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
 ## 简介
 
 `dsh-bid-qual-check` 是面向投标专员、招标代理与资格审查辅助人员的 DeepSeek Harness（DSH）纯本地核查插件。它只读解析 JSON/YAML 格式的投标人资格条件核对表（表头 + 逐条资格条件行），依据随包规则包 `rules/bid-qual-check.yaml` 逐行检查要求内容、投标人实际情况、证明材料、本机构结论口径、否决项闭环、表头主体、序号唯一性与模板占位符，输出精确到行号与栏名的复核差异清单。
@@ -35,6 +40,11 @@ node samples/quickstart/run.mjs
 插件将读取 `samples/quickstart/input/BQ-001-unsafe.json`，输出命中差异（1 条 `warn`、`skipped: 1`）及对应行号与栏名。
 
 ![dsh-bid-qual-check 快速上手示例](docs/assets/quickstart.png)
+
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
 
 ## 核心能力
 
@@ -70,7 +80,7 @@ node samples/quickstart/run.mjs
 ## 兼容性
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node.js `>=24.9.0 <25` · 纯本地只读规则核查
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node.js `>=24.9.0 <25` · 纯本地只读规则核查
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
