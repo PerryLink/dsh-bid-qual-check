@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Bid qualification check",
-    "description": "Walk a bidder qualification condition register row by row and point at exactly which row and column do not close the loop."
+    "description": "Walk a bidder qualification condition register row by row and point at exactly which row and column do not close the loop.",
+    "detail": "docs/MARKET-en.md"
   }
 }
